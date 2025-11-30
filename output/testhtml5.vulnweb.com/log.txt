@@ -1,0 +1,151 @@
+2025-11-29 14:10:21,421 - INFO - Starting CLI Mode...
+2025-11-29 14:10:21,421 - INFO - Using search engine: google_api
+2025-11-29 14:10:21,422 - INFO - Loaded API credentials from config.json
+2025-11-29 14:10:21,422 - INFO - Category filter applied: ['directory_listing'] -> 10/109 dorks
+2025-11-29 14:10:21,422 - INFO - Limit applied: 10/10 dorks
+2025-11-29 14:10:21,422 - INFO - Target: testhtml5.vulnweb.com
+2025-11-29 14:10:21,422 - INFO - Loaded 10 dorks to scan.
+2025-11-29 14:10:21,423 - INFO - Starting scan (Press Ctrl+C to stop)...
+2025-11-29 14:10:21,423 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:21,424 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com intitle:"index of"
+2025-11-29 14:10:22,112 - INFO - API: Found 0 results. Quota: 1/100
+2025-11-29 14:10:22,113 - INFO - No results returned from search engine for dork: intitle:"index of"
+2025-11-29 14:10:22,113 - INFO - Scan completed.
+2025-11-29 14:10:22,114 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:22,115 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com "Parent Directory"
+2025-11-29 14:10:22,670 - INFO - API: Found 0 results. Quota: 2/100
+2025-11-29 14:10:22,672 - INFO - No results returned from search engine for dork: "Parent Directory"
+2025-11-29 14:10:22,672 - INFO - Scan completed.
+2025-11-29 14:10:22,673 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:22,673 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com intitle:"index of" "parent directory"
+2025-11-29 14:10:23,216 - INFO - API: Found 0 results. Quota: 3/100
+2025-11-29 14:10:23,218 - INFO - No results returned from search engine for dork: intitle:"index of" "parent directory"
+2025-11-29 14:10:23,218 - INFO - Scan completed.
+2025-11-29 14:10:23,219 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:23,219 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com intitle:"index of" "DCIM"
+2025-11-29 14:10:23,731 - INFO - API: Found 0 results. Quota: 4/100
+2025-11-29 14:10:23,732 - INFO - No results returned from search engine for dork: intitle:"index of" "DCIM"
+2025-11-29 14:10:23,733 - INFO - Scan completed.
+2025-11-29 14:10:23,734 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:23,734 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com intitle:"index of" "ftp" (pub | incoming)
+2025-11-29 14:10:24,285 - INFO - API: Found 0 results. Quota: 5/100
+2025-11-29 14:10:24,286 - INFO - No results returned from search engine for dork: intitle:"index of" "ftp" (pub | incoming)
+2025-11-29 14:10:24,286 - INFO - Scan completed.
+2025-11-29 14:10:24,288 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:24,288 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com intitle:"index of" "backup"
+2025-11-29 14:10:24,867 - INFO - API: Found 0 results. Quota: 6/100
+2025-11-29 14:10:24,868 - INFO - No results returned from search engine for dork: intitle:"index of" "backup"
+2025-11-29 14:10:24,868 - INFO - Scan completed.
+2025-11-29 14:10:24,869 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:24,869 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com intitle:"index of" "mail"
+2025-11-29 14:10:25,409 - INFO - API: Found 0 results. Quota: 7/100
+2025-11-29 14:10:25,411 - INFO - No results returned from search engine for dork: intitle:"index of" "mail"
+2025-11-29 14:10:25,412 - INFO - Scan completed.
+2025-11-29 14:10:25,413 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:25,413 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com intitle:"index of" "password"
+2025-11-29 14:10:25,917 - INFO - API: Found 0 results. Quota: 8/100
+2025-11-29 14:10:25,918 - INFO - No results returned from search engine for dork: intitle:"index of" "password"
+2025-11-29 14:10:25,918 - INFO - Scan completed.
+2025-11-29 14:10:25,919 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:25,919 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com intitle:"index of" "secrets"
+2025-11-29 14:10:26,427 - INFO - API: Found 0 results. Quota: 9/100
+2025-11-29 14:10:26,432 - INFO - No results returned from search engine for dork: intitle:"index of" "secrets"
+2025-11-29 14:10:26,433 - INFO - Scan completed.
+2025-11-29 14:10:26,436 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleAPISearchEngine
+2025-11-29 14:10:26,437 - INFO - Searching Google (API) for: site:testhtml5.vulnweb.com intitle:"index of" "config"
+2025-11-29 14:10:27,006 - INFO - API: Found 0 results. Quota: 10/100
+2025-11-29 14:10:27,007 - INFO - No results returned from search engine for dork: intitle:"index of" "config"
+2025-11-29 14:10:27,007 - INFO - Scan completed.
+2025-11-29 14:10:27,007 - INFO - Scan finished.
+2025-11-29 14:10:27,007 - INFO - Results saved to output/testhtml5.vulnweb.com/
+2025-11-29 14:10:27,008 - INFO - Also exported JSON and CSV to output/testhtml5.vulnweb.com/result/
+2025-11-29 14:16:39,362 - INFO - Starting CLI Mode...
+2025-11-29 14:16:39,363 - INFO - Using search engine: google_scraper
+2025-11-29 14:16:39,363 - INFO - Fetching fresh proxies...
+2025-11-29 14:16:45,347 - INFO - Successfully fetched 37948 proxies.
+2025-11-29 14:16:45,349 - INFO - Auto proxies loaded: 37948
+2025-11-29 14:16:45,349 - INFO - Category filter applied: ['exposed_env'] -> 9/109 dorks
+2025-11-29 14:16:45,349 - INFO - Limit applied: 3/9 dorks
+2025-11-29 14:16:45,350 - INFO - Target: testhtml5.vulnweb.com
+2025-11-29 14:16:45,350 - INFO - Loaded 3 dorks to scan.
+2025-11-29 14:16:45,350 - INFO - Starting scan (Press Ctrl+C to stop)...
+2025-11-29 14:16:45,352 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleScraperAsyncEngine
+2025-11-29 14:17:19,904 - INFO - Starting CLI Mode...
+2025-11-29 14:17:19,904 - INFO - Using search engine: google_scraper
+2025-11-29 14:17:19,904 - INFO - Fetching fresh proxies...
+2025-11-29 14:17:20,693 - INFO - Successfully fetched 37948 proxies.
+2025-11-29 14:17:20,695 - INFO - Auto proxies loaded: 37948
+2025-11-29 14:17:20,695 - INFO - Category filter applied: ['exposed_env'] -> 9/109 dorks
+2025-11-29 14:17:20,695 - INFO - Limit applied: 3/9 dorks
+2025-11-29 14:17:20,696 - INFO - Target: testhtml5.vulnweb.com
+2025-11-29 14:17:20,696 - INFO - Loaded 3 dorks to scan.
+2025-11-29 14:17:20,696 - INFO - Starting scan (Press Ctrl+C to stop)...
+2025-11-29 14:17:20,697 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleScraperAsyncEngine
+2025-11-29 14:17:22,535 - WARNING - Request error (attempt 1, proxy=http://172.67.254.242:80): 400, message='Bad Request', url='http://172.67.254.242'
+2025-11-29 14:17:24,693 - WARNING - Request error (attempt 2, proxy=http://91.193.59.184:80): 400, message='Bad Request', url='http://91.193.59.184'
+2025-11-29 14:17:27,697 - WARNING - Request error (attempt 3, proxy=http://172.67.167.15:80): 400, message='Bad Request', url='http://172.67.167.15'
+2025-11-29 14:17:32,524 - WARNING - Request error (attempt 4, proxy=http://185.176.26.68:80): 400, message='Bad Request', url='http://185.176.26.68'
+2025-11-29 14:17:41,125 - INFO - No results returned from search engine for dork: filetype:env
+2025-11-29 14:17:41,125 - INFO - Scan completed.
+2025-11-29 14:17:41,125 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleScraperAsyncEngine
+2025-11-29 14:17:42,828 - WARNING - Request error (attempt 1, proxy=http://170.114.46.51:80): 400, message='Bad Request', url='http://170.114.46.51'
+2025-11-29 14:17:44,432 - WARNING - Request error (attempt 2, proxy=http://104.16.105.75:80): 400, message='Bad Request', url='http://104.16.105.75'
+2025-11-29 14:17:47,110 - WARNING - Request error (attempt 3, proxy=http://185.162.230.107:80): 400, message='Bad Request', url='http://185.162.230.107'
+2025-11-29 14:17:51,975 - WARNING - Request error (attempt 4, proxy=http://104.21.1.225:80): 400, message='Bad Request', url='http://104.21.1.225'
+2025-11-29 14:18:00,673 - INFO - No results returned from search engine for dork: intext:"DB_PASSWORD" ext:env
+2025-11-29 14:18:00,673 - INFO - Scan completed.
+2025-11-29 14:18:00,674 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleScraperAsyncEngine
+2025-11-29 14:18:02,650 - WARNING - Request error (attempt 1, proxy=http://108.162.195.192:80): 400, message='Bad Request', url='http://108.162.195.192'
+2025-11-29 14:18:04,127 - WARNING - Request error (attempt 2, proxy=http://5.10.244.237:80): 400, message='Bad Request', url='http://5.10.244.237'
+2025-11-29 14:18:22,149 - WARNING - Request error (attempt 3, proxy=http://117.4.50.142:32650): 
+2025-11-29 14:18:26,888 - WARNING - Request error (attempt 4, proxy=http://45.131.5.224:80): 400, message='Bad Request', url='http://45.131.5.224'
+2025-11-29 14:18:35,584 - INFO - No results returned from search engine for dork: inurl:/.env
+2025-11-29 14:18:35,584 - INFO - Scan completed.
+2025-11-29 14:18:35,584 - INFO - Scan finished.
+2025-11-29 14:18:35,584 - INFO - Results saved to output/testhtml5.vulnweb.com/
+2025-11-29 14:18:35,586 - INFO - Also exported JSON and CSV to output/testhtml5.vulnweb.com/result/
+2025-11-29 14:21:35,771 - INFO - Starting CLI Mode...
+2025-11-29 14:21:35,772 - INFO - Using search engine: google_scraper
+2025-11-29 14:21:35,772 - INFO - Category filter applied: ['exposed_env'] -> 9/109 dorks
+2025-11-29 14:21:35,772 - INFO - Limit applied: 5/9 dorks
+2025-11-29 14:21:35,773 - INFO - Target: testhtml5.vulnweb.com
+2025-11-29 14:21:35,773 - INFO - Loaded 5 dorks to scan.
+2025-11-29 14:21:35,773 - INFO - Starting scan (Press Ctrl+C to stop)...
+2025-11-29 14:21:35,774 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleScraperAsyncEngine
+2025-11-29 14:21:39,092 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:21:41,315 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:21:44,262 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:21:49,066 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:21:57,371 - INFO - No results returned from search engine for dork: filetype:env
+2025-11-29 14:21:57,371 - INFO - Scan completed.
+2025-11-29 14:21:57,372 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleScraperAsyncEngine
+2025-11-29 14:22:00,248 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:02,907 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:05,858 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:10,746 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:19,275 - INFO - No results returned from search engine for dork: intext:"DB_PASSWORD" ext:env
+2025-11-29 14:22:19,276 - INFO - Scan completed.
+2025-11-29 14:22:19,276 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleScraperAsyncEngine
+2025-11-29 14:22:23,220 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:25,012 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:28,744 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:33,859 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:42,520 - INFO - No results returned from search engine for dork: inurl:/.env
+2025-11-29 14:22:42,520 - INFO - Scan completed.
+2025-11-29 14:22:42,521 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleScraperAsyncEngine
+2025-11-29 14:22:45,201 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:47,430 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:50,526 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:22:55,633 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:23:04,133 - INFO - No results returned from search engine for dork: index of /.env
+2025-11-29 14:23:04,133 - INFO - Scan completed.
+2025-11-29 14:23:04,134 - INFO - Starting scan for target: testhtml5.vulnweb.com using GoogleScraperAsyncEngine
+2025-11-29 14:23:06,307 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:23:08,091 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:23:11,084 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:23:15,852 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:23:24,197 - INFO - No results returned from search engine for dork: filetype:env intext:"APP_ENV"
+2025-11-29 14:23:24,197 - INFO - Scan completed.
+2025-11-29 14:23:24,198 - INFO - Scan finished.
+2025-11-29 14:23:24,198 - INFO - Results saved to output/testhtml5.vulnweb.com/
+2025-11-29 14:23:24,200 - INFO - Also exported JSON and CSV to output/testhtml5.vulnweb.com/result/

@@ -1,0 +1,56 @@
+Title: SecurityTweets - HTML5 test website for Acunetix Web Vulnerability Scanner
+Link: 
+Dork: filetype:env
+----------------------------------------
+Title: testhtml5.vulnweb.com/static/app/partials/about.html
+Link: http://testhtml5.vulnweb.com/static/app/partials/about.html
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets - HTML5 test website for Acunetix Web Vulnerability Scanner
+Link: 
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets - HTML5 test website for Acunetix Web Vulnerability...
+Link: http://testhtml5.vulnweb.com/
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets
+Link: http://testhtml5.vulnweb.com/comment
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets
+Link: http://testhtml5.vulnweb.com/report
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets
+Link: http://testhtml5.vulnweb.com/like
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets - HTML5 test website for Acunetix Web Vulnerability Scanner
+Link: 
+Dork: filetype:env
+----------------------------------------
+Title: testhtml5.vulnweb.com/static/app/partials/about.html
+Link: http://testhtml5.vulnweb.com/static/app/partials/about.html
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets - HTML5 test website for Acunetix Web Vulnerability Scanner
+Link: 
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets - HTML5 test website for Acunetix Web Vulnerability...
+Link: http://testhtml5.vulnweb.com/
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets
+Link: http://testhtml5.vulnweb.com/comment
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets
+Link: http://testhtml5.vulnweb.com/report
+Dork: index of /.env
+----------------------------------------
+Title: SecurityTweets
+Link: http://testhtml5.vulnweb.com/like
+Dork: index of /.env
+----------------------------------------

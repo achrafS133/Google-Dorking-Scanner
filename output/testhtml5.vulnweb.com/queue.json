@@ -1,0 +1,7 @@
+[
+    {
+        "category": "exposed_env",
+        "dork": "filetype:env intext:\"APP_ENV\"",
+        "full_query": "site:testhtml5.vulnweb.com filetype:env intext:\"APP_ENV\""
+    }
+]

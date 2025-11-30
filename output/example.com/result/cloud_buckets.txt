@@ -1,0 +1,160 @@
+Title: Cloud Object Storage – Amazon S3 – Amazon Web Services
+Link: https://s3.amazonaws.com/
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: FNAF Unblocked - FreezeNova
+Link: https://unblocked-games.s3.amazonaws.com/fnaf.html
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: Sustainable Management of Industrial Non-Hazardous Secondary ...
+Link: https://edgi-wm-archive.s3.amazonaws.com/66d43eb980db4a8af54addeed454d01c2fe10da0b2ba83c233792a5a2c5163e3
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: Frequent Heat Island Questions and Resources | US EPA
+Link: https://edgi-wm-archive.s3.amazonaws.com/294f770f19750fdc3990b504b7bdf432a0f1baa4a9e595bf39b9e325d7d6dcea
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: Protecting Children's Environmental Health | US EPA
+Link: https://edgi-wm-archive.s3.amazonaws.com/bdd8415c47cf78e2d6bb05ed9425726eb51339a67a7c00759b25b04f8476d37e
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: About OEEO | OEEO | CDC
+Link: https://edgi-wm-archive.s3.amazonaws.com/507adb1b0a54891109840b15ce186f89e83d0d5bf3f9d74408e782de5426efb9
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: Climate Change Impacts | US EPA
+Link: https://edgi-wm-archive.s3.amazonaws.com/d7fbae87d63cc25b5b793e6acc569c2627d1c6a537945e98c9df5b40eeb61939
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: Specific EPA Grant Programs | US EPA
+Link: https://edgi-wm-archive.s3.amazonaws.com/9fafe1a104be5fada012b23a7859e3377a8e6130ff5516be7e6983bea8cbe669
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: Non-CO2 Greenhouse Gas Emission Projections & Mitigation | US ...
+Link: https://edgi-wm-archive.s3.amazonaws.com/151c3ce61af2dfb47bc9d1ec36fcdc5963b1d7a45a81dfc46c1325ccc1124be2
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: Financial Assistance from the Methane Emissions Reduction ...
+Link: https://edgi-wm-archive.s3.amazonaws.com/4132bd0fc568e93171b1129d88c4b37420f1c1e926565ac5aabf3629440b11ae
+Dork: site:s3.amazonaws.com
+----------------------------------------
+Title: Type VI secretion system mutations reduced competitive fitness of ...
+Link: https://rcastoragev2.blob.core.windows.net/1954ac68335a6a63d2c7e94199bfc30b/PMC8578542.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: TAF1 plays a critical role in AML1-ETO driven leukemogenesis ...
+Link: https://rcastoragev2.blob.core.windows.net/84697b95cced339adf373fae2a548875/PMC6820555.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: Bone-targeting AAV-mediated silencing of Schnurri-3 prevents bone ...
+Link: https://rcastoragev2.blob.core.windows.net/79ccdd535abe623bce73caed7e03e976/PMC6609711.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: SARS-CoV-2-mediated dysregulation of metabolism and autophagy ...
+Link: https://rcastoragev2.blob.core.windows.net/acb8d259d493b924ddc417ef4dee98d3/PMC8217552.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: Combination therapy protects macaques against advanced Marburg ...
+Link: https://rcastoragev2.blob.core.windows.net/3216c4fe290483cd5608e5f381dd6298/PMC7994808.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: Endogenous aldehyde accumulation generates genotoxicity and ...
+Link: https://rcastoragev2.blob.core.windows.net/fde4d8176f94933989732c77b01de3be/PMC7935981.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: A histone H3K4me1-specific binding protein is required for siRNA ...
+Link: https://rcastoragev2.blob.core.windows.net/a40e61c8a2385b1994026352f00555f6/PMC8184781.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: Superstrong, superstiff, and conductive alginate hydrogels | Nature ...
+Link: https://rcastoragev2.blob.core.windows.net/ae7a5da4e6423da001704984f79709d5/PMC9156673.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: Interface-induced magnetic polar metal phase in complex oxides ...
+Link: https://rcastoragev2.blob.core.windows.net/ef539405593479fd4260357514c4317f/PMC6868157.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: Mouse tissue glycome atlas 2022 highlights inter-organ variation in ...
+Link: https://rcastoragev2.blob.core.windows.net/771a56148ddcd5651af0e50427611964/PMC9592591.pdf
+Dork: site:blob.core.windows.net
+----------------------------------------
+Title: SocialMediaPosting - Schema.org Type
+Link: https://schema.googleapis.com/SocialMediaPosting
+Dork: site:googleapis.com
+----------------------------------------
+Title: WebApplication - Schema.org Type
+Link: https://schema.googleapis.com/WebApplication
+Dork: site:googleapis.com
+----------------------------------------
+Title: image - Schema.org Property
+Link: https://schema.googleapis.com/image
+Dork: site:googleapis.com
+----------------------------------------
+Title: LocalBusiness - Schema.org Type
+Link: https://schema.googleapis.com/LocalBusiness
+Dork: site:googleapis.com
+----------------------------------------
+Title: Offer - Schema.org Type
+Link: https://schema.googleapis.com/Offer
+Dork: site:googleapis.com
+----------------------------------------
+Title: identifier - Schema.org Property
+Link: https://schema.googleapis.com/identifier
+Dork: site:googleapis.com
+----------------------------------------
+Title: location - Schema.org Property
+Link: https://schema.googleapis.com/location
+Dork: site:googleapis.com
+----------------------------------------
+Title: datePublished - Schema.org Property
+Link: https://schema.googleapis.com/datePublished
+Dork: site:googleapis.com
+----------------------------------------
+Title: Photograph - Schema.org Type
+Link: https://schema.googleapis.com/Photograph
+Dork: site:googleapis.com
+----------------------------------------
+Title: NewsArticle - Schema.org Type
+Link: https://schema.googleapis.com/NewsArticle
+Dork: site:googleapis.com
+----------------------------------------
+Title: Sign-in - Google Drive
+Link: https://drive.google.com/drive/recent
+Dork: site:drive.google.com
+----------------------------------------
+Title: Sign-in - Google Drive
+Link: https://drive.google.com/drive/settings
+Dork: site:drive.google.com
+----------------------------------------
+Title: Sign-in - Google Drive
+Link: https://drive.google.com/drive/home
+Dork: site:drive.google.com
+----------------------------------------
+Title: Sign-in - Google Drive
+Link: https://drive.google.com/drive/starred
+Dork: site:drive.google.com
+----------------------------------------
+Title: Sign-in - Google Drive
+Link: https://drive.google.com/drive/quota
+Dork: site:drive.google.com
+----------------------------------------
+Title: Sign in - Google Accounts
+Link: https://drive.google.com/keep/
+Dork: site:drive.google.com
+----------------------------------------
+Title: Sign-in - Google Drive
+Link: https://drive.google.com/drive/u/0
+Dork: site:drive.google.com
+----------------------------------------
+Title: PMBOK 6 EN.pdf - Google Drive
+Link: https://drive.google.com/file/d/1Ln91Ies6LZ78W2aRQhW68dJ9vRX1oPba
+Dork: site:drive.google.com
+----------------------------------------
+Title: Bio In Instagram - Google Drive
+Link: https://drive.google.com/file/d/1eoYBwDDHLAQ7RcCignAn69EzDzRlcqVo/
+Dork: site:drive.google.com
+----------------------------------------
+Title: Jane The Virgin - Season 1 - Google Drive
+Link: https://drive.google.com/file/d/1AHdswaCFq1TVdY1XyHIeawQc_pQfpMIW/
+Dork: site:drive.google.com
+----------------------------------------
