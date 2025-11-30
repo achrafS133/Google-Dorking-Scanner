@@ -1,0 +1,12 @@
+[
+    {
+        "category": "exposed_env",
+        "dork": "index of /.env",
+        "full_query": "site:example.com index of /.env"
+    },
+    {
+        "category": "exposed_env",
+        "dork": "filetype:env intext:\"APP_ENV\"",
+        "full_query": "site:example.com filetype:env intext:\"APP_ENV\""
+    }
+]

@@ -1,0 +1,742 @@
+2025-11-29 13:50:34,823 - INFO - Starting CLI Mode...
+2025-11-29 13:50:34,823 - INFO - Using search engine: google_api
+2025-11-29 13:50:34,823 - ERROR - Google API is not configured. Please run the GUI to set it up, or create a 'google_api.json' file.
+2025-11-29 13:51:36,048 - INFO - Starting CLI Mode...
+2025-11-29 13:51:36,048 - INFO - Using search engine: google_api
+2025-11-29 13:51:36,050 - INFO - Loaded API credentials from config.json
+2025-11-29 13:51:36,050 - INFO - Target: example.com
+2025-11-29 13:51:36,050 - INFO - Loaded 109 dorks to scan.
+2025-11-29 13:51:36,051 - INFO - Starting scan (Press Ctrl+C to stop)...
+2025-11-29 13:51:36,053 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:36,053 - INFO - Searching Google (API) for: site:example.com filetype:env
+2025-11-29 13:51:37,330 - INFO - API: Found 0 results. Quota: 1/100
+2025-11-29 13:51:37,332 - INFO - No results returned from search engine for dork: filetype:env
+2025-11-29 13:51:37,332 - INFO - Scan completed.
+2025-11-29 13:51:37,334 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:37,335 - INFO - Searching Google (API) for: site:example.com intext:"DB_PASSWORD" ext:env
+2025-11-29 13:51:38,533 - INFO - API: Found 0 results. Quota: 2/100
+2025-11-29 13:51:38,537 - INFO - No results returned from search engine for dork: intext:"DB_PASSWORD" ext:env
+2025-11-29 13:51:38,537 - INFO - Scan completed.
+2025-11-29 13:51:38,538 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:38,539 - INFO - Searching Google (API) for: site:example.com inurl:/.env
+2025-11-29 13:51:39,546 - INFO - API: Found 0 results. Quota: 3/100
+2025-11-29 13:51:39,548 - INFO - No results returned from search engine for dork: inurl:/.env
+2025-11-29 13:51:39,548 - INFO - Scan completed.
+2025-11-29 13:51:39,550 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:39,550 - INFO - Searching Google (API) for: site:example.com index of /.env
+2025-11-29 13:51:40,474 - INFO - API: Found 0 results. Quota: 4/100
+2025-11-29 13:51:40,476 - INFO - No results returned from search engine for dork: index of /.env
+2025-11-29 13:51:40,477 - INFO - Scan completed.
+2025-11-29 13:51:40,478 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:40,478 - INFO - Searching Google (API) for: site:example.com filetype:env intext:"APP_ENV"
+2025-11-29 13:51:41,219 - INFO - API: Found 0 results. Quota: 5/100
+2025-11-29 13:51:41,221 - INFO - No results returned from search engine for dork: filetype:env intext:"APP_ENV"
+2025-11-29 13:51:41,221 - INFO - Scan completed.
+2025-11-29 13:51:41,222 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:41,223 - INFO - Searching Google (API) for: site:example.com filetype:env intext:AWS_SECRET
+2025-11-29 13:51:42,169 - INFO - API: Found 0 results. Quota: 6/100
+2025-11-29 13:51:42,171 - INFO - No results returned from search engine for dork: filetype:env intext:AWS_SECRET
+2025-11-29 13:51:42,171 - INFO - Scan completed.
+2025-11-29 13:51:42,172 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:42,172 - INFO - Searching Google (API) for: site:example.com filetype:env intext:mail_host + intext:bluehost
+2025-11-29 13:51:42,893 - INFO - API: Found 0 results. Quota: 7/100
+2025-11-29 13:51:42,895 - INFO - No results returned from search engine for dork: filetype:env intext:mail_host + intext:bluehost
+2025-11-29 13:51:42,895 - INFO - Scan completed.
+2025-11-29 13:51:42,897 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:42,897 - INFO - Searching Google (API) for: site:example.com intitle:"index of" .env
+2025-11-29 13:51:43,798 - INFO - API: Found 0 results. Quota: 8/100
+2025-11-29 13:51:43,800 - INFO - No results returned from search engine for dork: intitle:"index of" .env
+2025-11-29 13:51:43,801 - INFO - Scan completed.
+2025-11-29 13:51:43,802 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:43,802 - INFO - Searching Google (API) for: site:example.com intext:"APP_ENV=" | intext:"APP_DEBUG=" | intext:"APP_KEY=" ext:env
+2025-11-29 13:51:44,603 - INFO - API: Found 0 results. Quota: 9/100
+2025-11-29 13:51:44,605 - INFO - No results returned from search engine for dork: intext:"APP_ENV=" | intext:"APP_DEBUG=" | intext:"APP_KEY=" ext:env
+2025-11-29 13:51:44,605 - INFO - Scan completed.
+2025-11-29 13:51:44,607 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:44,607 - INFO - Searching Google (API) for: site:example.com inurl:admin
+2025-11-29 13:51:45,206 - INFO - API: Found 0 results. Quota: 10/100
+2025-11-29 13:51:45,208 - INFO - No results returned from search engine for dork: inurl:admin
+2025-11-29 13:51:45,208 - INFO - Scan completed.
+2025-11-29 13:51:45,210 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:45,211 - INFO - Searching Google (API) for: site:example.com inurl:login
+2025-11-29 13:51:45,844 - INFO - API: Found 0 results. Quota: 11/100
+2025-11-29 13:51:45,845 - INFO - No results returned from search engine for dork: inurl:login
+2025-11-29 13:51:45,845 - INFO - Scan completed.
+2025-11-29 13:51:45,847 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:45,847 - INFO - Searching Google (API) for: site:example.com inurl:admin/login
+2025-11-29 13:51:46,459 - INFO - API: Found 0 results. Quota: 12/100
+2025-11-29 13:51:46,467 - INFO - No results returned from search engine for dork: inurl:admin/login
+2025-11-29 13:51:46,468 - INFO - Scan completed.
+2025-11-29 13:51:46,475 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:46,475 - INFO - Searching Google (API) for: site:example.com intitle:"Admin Login"
+2025-11-29 13:51:47,250 - INFO - API: Found 0 results. Quota: 13/100
+2025-11-29 13:51:47,252 - INFO - No results returned from search engine for dork: intitle:"Admin Login"
+2025-11-29 13:51:47,252 - INFO - Scan completed.
+2025-11-29 13:51:47,254 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:47,254 - INFO - Searching Google (API) for: site:example.com inurl:wp-admin
+2025-11-29 13:51:48,063 - INFO - API: Found 0 results. Quota: 14/100
+2025-11-29 13:51:48,066 - INFO - No results returned from search engine for dork: inurl:wp-admin
+2025-11-29 13:51:48,066 - INFO - Scan completed.
+2025-11-29 13:51:48,068 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:48,069 - INFO - Searching Google (API) for: site:example.com intitle:"MikroTik RouterOS Managing Webpage"
+2025-11-29 13:51:48,835 - INFO - API: Found 0 results. Quota: 15/100
+2025-11-29 13:51:48,837 - INFO - No results returned from search engine for dork: intitle:"MikroTik RouterOS Managing Webpage"
+2025-11-29 13:51:48,837 - INFO - Scan completed.
+2025-11-29 13:51:48,839 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:48,839 - INFO - Searching Google (API) for: site:example.com inurl:"webadmin" filetype:nsf
+2025-11-29 13:51:49,718 - INFO - API: Found 0 results. Quota: 16/100
+2025-11-29 13:51:49,720 - INFO - No results returned from search engine for dork: inurl:"webadmin" filetype:nsf
+2025-11-29 13:51:49,721 - INFO - Scan completed.
+2025-11-29 13:51:49,722 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:49,722 - INFO - Searching Google (API) for: site:example.com intitle:"Dell Remote Access Controller"
+2025-11-29 13:51:50,554 - INFO - API: Found 0 results. Quota: 17/100
+2025-11-29 13:51:50,556 - INFO - No results returned from search engine for dork: intitle:"Dell Remote Access Controller"
+2025-11-29 13:51:50,557 - INFO - Scan completed.
+2025-11-29 13:51:50,559 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:50,559 - INFO - Searching Google (API) for: site:example.com intitle:"ZyXEL Prestige Router" "Enter password"
+2025-11-29 13:51:51,373 - INFO - API: Found 0 results. Quota: 18/100
+2025-11-29 13:51:51,375 - INFO - No results returned from search engine for dork: intitle:"ZyXEL Prestige Router" "Enter password"
+2025-11-29 13:51:51,377 - INFO - Scan completed.
+2025-11-29 13:51:51,379 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:51,379 - INFO - Searching Google (API) for: site:example.com inurl:postfixadmin intitle:"postfix admin" ext:php
+2025-11-29 13:51:52,002 - INFO - API: Found 0 results. Quota: 19/100
+2025-11-29 13:51:52,002 - INFO - No results returned from search engine for dork: inurl:postfixadmin intitle:"postfix admin" ext:php
+2025-11-29 13:51:52,002 - INFO - Scan completed.
+2025-11-29 13:51:52,005 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:52,005 - INFO - Searching Google (API) for: site:example.com intitle:"phpPgAdmin - Login"
+2025-11-29 13:51:52,591 - INFO - API: Found 0 results. Quota: 20/100
+2025-11-29 13:51:52,594 - INFO - No results returned from search engine for dork: intitle:"phpPgAdmin - Login"
+2025-11-29 13:51:52,594 - INFO - Scan completed.
+2025-11-29 13:51:52,597 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:52,597 - INFO - Searching Google (API) for: site:example.com inurl:"/slxweb.dll/external?name=(custportal|webticketcust)"
+2025-11-29 13:51:53,606 - INFO - API: Found 0 results. Quota: 21/100
+2025-11-29 13:51:53,609 - INFO - No results returned from search engine for dork: inurl:"/slxweb.dll/external?name=(custportal|webticketcust)"
+2025-11-29 13:51:53,609 - INFO - Scan completed.
+2025-11-29 13:51:53,611 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:53,611 - INFO - Searching Google (API) for: site:example.com intitle:"Login - OTRS" inurl:pl
+2025-11-29 13:51:54,559 - INFO - API: Found 0 results. Quota: 22/100
+2025-11-29 13:51:54,561 - INFO - No results returned from search engine for dork: intitle:"Login - OTRS" inurl:pl
+2025-11-29 13:51:54,561 - INFO - Scan completed.
+2025-11-29 13:51:54,562 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:54,562 - INFO - Searching Google (API) for: site:example.com intitle:"Zimbra Web Client Sign In"
+2025-11-29 13:51:55,409 - INFO - API: Found 0 results. Quota: 23/100
+2025-11-29 13:51:55,410 - INFO - No results returned from search engine for dork: intitle:"Zimbra Web Client Sign In"
+2025-11-29 13:51:55,410 - INFO - Scan completed.
+2025-11-29 13:51:55,411 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:55,412 - INFO - Searching Google (API) for: site:example.com inurl:"/siteadmin/index.php"
+2025-11-29 13:51:56,334 - INFO - API: Found 0 results. Quota: 24/100
+2025-11-29 13:51:56,336 - INFO - No results returned from search engine for dork: inurl:"/siteadmin/index.php"
+2025-11-29 13:51:56,336 - INFO - Scan completed.
+2025-11-29 13:51:56,336 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:56,338 - INFO - Searching Google (API) for: site:example.com inurl:"/admin/login.php"
+2025-11-29 13:51:57,261 - INFO - API: Found 0 results. Quota: 25/100
+2025-11-29 13:51:57,262 - INFO - No results returned from search engine for dork: inurl:"/admin/login.php"
+2025-11-29 13:51:57,263 - INFO - Scan completed.
+2025-11-29 13:51:57,265 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:57,265 - INFO - Searching Google (API) for: site:example.com inurl:"/administrator/index.php?autologin=1"
+2025-11-29 13:51:57,847 - INFO - API: Found 0 results. Quota: 26/100
+2025-11-29 13:51:57,849 - INFO - No results returned from search engine for dork: inurl:"/administrator/index.php?autologin=1"
+2025-11-29 13:51:57,849 - INFO - Scan completed.
+2025-11-29 13:51:57,850 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:57,850 - INFO - Searching Google (API) for: site:example.com filetype:log
+2025-11-29 13:51:58,533 - INFO - API: Found 0 results. Quota: 27/100
+2025-11-29 13:51:58,534 - INFO - No results returned from search engine for dork: filetype:log
+2025-11-29 13:51:58,535 - INFO - Scan completed.
+2025-11-29 13:51:58,536 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:58,536 - INFO - Searching Google (API) for: site:example.com intext:"Error" ext:log
+2025-11-29 13:51:59,164 - INFO - API: Found 0 results. Quota: 28/100
+2025-11-29 13:51:59,166 - INFO - No results returned from search engine for dork: intext:"Error" ext:log
+2025-11-29 13:51:59,167 - INFO - Scan completed.
+2025-11-29 13:51:59,168 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:59,168 - INFO - Searching Google (API) for: site:example.com inurl:/logs
+2025-11-29 13:51:59,836 - INFO - API: Found 0 results. Quota: 29/100
+2025-11-29 13:51:59,838 - INFO - No results returned from search engine for dork: inurl:/logs
+2025-11-29 13:51:59,838 - INFO - Scan completed.
+2025-11-29 13:51:59,843 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:51:59,843 - INFO - Searching Google (API) for: site:example.com index of /logs
+2025-11-29 13:52:00,774 - INFO - API: Found 1 results. Quota: 30/100
+2025-11-29 13:52:00,776 - INFO - Found 1 results for dork: index of /logs
+2025-11-29 13:52:00,778 - INFO - Found: Example Domain - https://example.com/
+2025-11-29 13:52:00,778 - INFO - Scan completed.
+2025-11-29 13:52:00,780 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:00,780 - INFO - Searching Google (API) for: site:example.com inurl:"/irclogs/" ext:log
+2025-11-29 13:52:02,333 - INFO - API: Found 0 results. Quota: 31/100
+2025-11-29 13:52:02,335 - INFO - No results returned from search engine for dork: inurl:"/irclogs/" ext:log
+2025-11-29 13:52:02,335 - INFO - Scan completed.
+2025-11-29 13:52:02,336 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:02,337 - INFO - Searching Google (API) for: site:example.com "Fatal NI connect error" ", connecting to:" ext:log
+2025-11-29 13:52:03,150 - INFO - API: Found 0 results. Quota: 32/100
+2025-11-29 13:52:03,151 - INFO - No results returned from search engine for dork: "Fatal NI connect error" ", connecting to:" ext:log
+2025-11-29 13:52:03,152 - INFO - Scan completed.
+2025-11-29 13:52:03,152 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:03,152 - INFO - Searching Google (API) for: site:example.com "SERVER_ADDR" "SERVER_PORT" "SERVER_NAME" ext:log
+2025-11-29 13:52:03,992 - INFO - API: Found 0 results. Quota: 33/100
+2025-11-29 13:52:03,994 - INFO - No results returned from search engine for dork: "SERVER_ADDR" "SERVER_PORT" "SERVER_NAME" ext:log
+2025-11-29 13:52:03,995 - INFO - Scan completed.
+2025-11-29 13:52:03,999 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:04,000 - INFO - Searching Google (API) for: site:example.com "Logfile of Trend Micro HijackThis" ext:log
+2025-11-29 13:52:04,655 - INFO - API: Found 0 results. Quota: 34/100
+2025-11-29 13:52:04,658 - INFO - No results returned from search engine for dork: "Logfile of Trend Micro HijackThis" ext:log
+2025-11-29 13:52:04,658 - INFO - Scan completed.
+2025-11-29 13:52:04,659 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:04,659 - INFO - Searching Google (API) for: site:example.com "PHP Fatal error: require()" ext:log
+2025-11-29 13:52:05,447 - INFO - API: Found 0 results. Quota: 35/100
+2025-11-29 13:52:05,450 - INFO - No results returned from search engine for dork: "PHP Fatal error: require()" ext:log
+2025-11-29 13:52:05,450 - INFO - Scan completed.
+2025-11-29 13:52:05,452 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:05,452 - INFO - Searching Google (API) for: site:example.com inurl:"/logs/www" ext:log
+2025-11-29 13:52:06,070 - INFO - API: Found 0 results. Quota: 36/100
+2025-11-29 13:52:06,072 - INFO - No results returned from search engine for dork: inurl:"/logs/www" ext:log
+2025-11-29 13:52:06,072 - INFO - Scan completed.
+2025-11-29 13:52:06,074 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:06,075 - INFO - Searching Google (API) for: site:example.com filetype:log inurl:"access.log" +intext:"HTTP/1.1"
+2025-11-29 13:52:06,793 - INFO - API: Found 0 results. Quota: 37/100
+2025-11-29 13:52:06,796 - INFO - No results returned from search engine for dork: filetype:log inurl:"access.log" +intext:"HTTP/1.1"
+2025-11-29 13:52:06,798 - INFO - Scan completed.
+2025-11-29 13:52:06,801 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:06,801 - INFO - Searching Google (API) for: site:example.com intext:"Session Start * * * *:*:* *" filetype:log
+2025-11-29 13:52:07,654 - INFO - API: Found 0 results. Quota: 38/100
+2025-11-29 13:52:07,658 - INFO - No results returned from search engine for dork: intext:"Session Start * * * *:*:* *" filetype:log
+2025-11-29 13:52:07,658 - INFO - Scan completed.
+2025-11-29 13:52:07,663 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:07,663 - INFO - Searching Google (API) for: site:example.com ext:log "Software: Microsoft Internet Information Services *.*"
+2025-11-29 13:52:08,258 - INFO - API: Found 0 results. Quota: 39/100
+2025-11-29 13:52:08,259 - INFO - No results returned from search engine for dork: ext:log "Software: Microsoft Internet Information Services *.*"
+2025-11-29 13:52:08,260 - INFO - Scan completed.
+2025-11-29 13:52:08,261 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:08,261 - INFO - Searching Google (API) for: site:example.com filetype:txt intext:"password"
+2025-11-29 13:52:09,030 - INFO - API: Found 0 results. Quota: 40/100
+2025-11-29 13:52:09,032 - INFO - No results returned from search engine for dork: filetype:txt intext:"password"
+2025-11-29 13:52:09,032 - INFO - Scan completed.
+2025-11-29 13:52:09,033 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:09,034 - INFO - Searching Google (API) for: site:example.com filetype:xls intext:"password"
+2025-11-29 13:52:10,566 - INFO - API: Found 0 results. Quota: 41/100
+2025-11-29 13:52:10,567 - INFO - No results returned from search engine for dork: filetype:xls intext:"password"
+2025-11-29 13:52:10,568 - INFO - Scan completed.
+2025-11-29 13:52:10,569 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:10,569 - INFO - Searching Google (API) for: site:example.com intext:"api_key"
+2025-11-29 13:52:11,454 - INFO - API: Found 0 results. Quota: 42/100
+2025-11-29 13:52:11,456 - INFO - No results returned from search engine for dork: intext:"api_key"
+2025-11-29 13:52:11,456 - INFO - Scan completed.
+2025-11-29 13:52:11,459 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:11,459 - INFO - Searching Google (API) for: site:example.com filetype:xls inurl:"email.xls"
+2025-11-29 13:52:12,474 - INFO - API: Found 0 results. Quota: 43/100
+2025-11-29 13:52:12,476 - INFO - No results returned from search engine for dork: filetype:xls inurl:"email.xls"
+2025-11-29 13:52:12,476 - INFO - Scan completed.
+2025-11-29 13:52:12,477 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:12,478 - INFO - Searching Google (API) for: site:example.com filetype:pst pst -from -to -date
+2025-11-29 13:52:13,326 - INFO - API: Found 0 results. Quota: 44/100
+2025-11-29 13:52:13,327 - INFO - No results returned from search engine for dork: filetype:pst pst -from -to -date
+2025-11-29 13:52:13,327 - INFO - Scan completed.
+2025-11-29 13:52:13,329 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:13,329 - INFO - Searching Google (API) for: site:example.com filetype:ctt Contact
+2025-11-29 13:52:14,095 - INFO - API: Found 0 results. Quota: 45/100
+2025-11-29 13:52:14,096 - INFO - No results returned from search engine for dork: filetype:ctt Contact
+2025-11-29 13:52:14,096 - INFO - Scan completed.
+2025-11-29 13:52:14,098 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:14,098 - INFO - Searching Google (API) for: site:example.com filetype:ctt "msn"
+2025-11-29 13:52:14,667 - INFO - API: Found 0 results. Quota: 46/100
+2025-11-29 13:52:14,669 - INFO - No results returned from search engine for dork: filetype:ctt "msn"
+2025-11-29 13:52:14,669 - INFO - Scan completed.
+2025-11-29 13:52:14,670 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:14,670 - INFO - Searching Google (API) for: site:example.com inurl:"putty.reg"
+2025-11-29 13:52:15,534 - INFO - API: Found 0 results. Quota: 47/100
+2025-11-29 13:52:15,535 - INFO - No results returned from search engine for dork: inurl:"putty.reg"
+2025-11-29 13:52:15,535 - INFO - Scan completed.
+2025-11-29 13:52:15,536 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:15,536 - INFO - Searching Google (API) for: site:example.com intext:"password" "Login Info" filetype:txt
+2025-11-29 13:52:16,758 - INFO - API: Found 0 results. Quota: 48/100
+2025-11-29 13:52:16,760 - INFO - No results returned from search engine for dork: intext:"password" "Login Info" filetype:txt
+2025-11-29 13:52:16,760 - INFO - Scan completed.
+2025-11-29 13:52:16,761 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:16,761 - INFO - Searching Google (API) for: site:example.com filetype:reg "Terminal Server Client"
+2025-11-29 13:52:18,244 - INFO - API: Found 0 results. Quota: 49/100
+2025-11-29 13:52:18,245 - INFO - No results returned from search engine for dork: filetype:reg "Terminal Server Client"
+2025-11-29 13:52:18,246 - INFO - Scan completed.
+2025-11-29 13:52:18,247 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:18,247 - INFO - Searching Google (API) for: site:example.com inurl:"credentials.txt" -github -git -gitlab
+2025-11-29 13:52:18,796 - INFO - API: Found 0 results. Quota: 50/100
+2025-11-29 13:52:18,798 - INFO - No results returned from search engine for dork: inurl:"credentials.txt" -github -git -gitlab
+2025-11-29 13:52:18,798 - INFO - Scan completed.
+2025-11-29 13:52:18,800 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:18,800 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "users.csv" | "credentials.csv" | "accounts.csv"
+2025-11-29 13:52:19,386 - INFO - API: Found 0 results. Quota: 51/100
+2025-11-29 13:52:19,389 - INFO - No results returned from search engine for dork: intitle:"index of" "users.csv" | "credentials.csv" | "accounts.csv"
+2025-11-29 13:52:19,389 - INFO - Scan completed.
+2025-11-29 13:52:19,391 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:19,391 - INFO - Searching Google (API) for: site:example.com filetype:sql
+2025-11-29 13:52:19,993 - INFO - API: Found 0 results. Quota: 52/100
+2025-11-29 13:52:19,995 - INFO - No results returned from search engine for dork: filetype:sql
+2025-11-29 13:52:19,995 - INFO - Scan completed.
+2025-11-29 13:52:19,996 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:19,996 - INFO - Searching Google (API) for: site:example.com filetype:db
+2025-11-29 13:52:20,950 - INFO - API: Found 0 results. Quota: 53/100
+2025-11-29 13:52:20,951 - INFO - No results returned from search engine for dork: filetype:db
+2025-11-29 13:52:20,951 - INFO - Scan completed.
+2025-11-29 13:52:20,952 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:20,952 - INFO - Searching Google (API) for: site:example.com index of /backup
+2025-11-29 13:52:21,620 - INFO - API: Found 1 results. Quota: 54/100
+2025-11-29 13:52:21,621 - INFO - Found 1 results for dork: index of /backup
+2025-11-29 13:52:21,622 - INFO - Found: Example Domain - https://example.com/
+2025-11-29 13:52:21,623 - INFO - Scan completed.
+2025-11-29 13:52:21,624 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:21,624 - INFO - Searching Google (API) for: site:example.com intext:"dump" filetype:sql
+2025-11-29 13:52:22,212 - INFO - API: Found 0 results. Quota: 55/100
+2025-11-29 13:52:22,215 - INFO - No results returned from search engine for dork: intext:"dump" filetype:sql
+2025-11-29 13:52:22,216 - INFO - Scan completed.
+2025-11-29 13:52:22,217 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:22,218 - INFO - Searching Google (API) for: site:example.com filetype:sql intext:"password" | pass | passwd intext:username intext:INSERT INTO `users` VALUES
+2025-11-29 13:52:22,964 - INFO - API: Found 0 results. Quota: 56/100
+2025-11-29 13:52:22,966 - INFO - No results returned from search engine for dork: filetype:sql intext:"password" | pass | passwd intext:username intext:INSERT INTO `users` VALUES
+2025-11-29 13:52:22,966 - INFO - Scan completed.
+2025-11-29 13:52:22,968 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:22,968 - INFO - Searching Google (API) for: site:example.com "-- MySQL dump" ext:sql -git
+2025-11-29 13:52:23,524 - INFO - API: Found 0 results. Quota: 57/100
+2025-11-29 13:52:23,525 - INFO - No results returned from search engine for dork: "-- MySQL dump" ext:sql -git
+2025-11-29 13:52:23,525 - INFO - Scan completed.
+2025-11-29 13:52:23,527 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:23,527 - INFO - Searching Google (API) for: site:example.com "-- Dumping data for table" ext:sql
+2025-11-29 13:52:24,200 - INFO - API: Found 0 results. Quota: 58/100
+2025-11-29 13:52:24,201 - INFO - No results returned from search engine for dork: "-- Dumping data for table" ext:sql
+2025-11-29 13:52:24,202 - INFO - Scan completed.
+2025-11-29 13:52:24,202 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:24,203 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "database.sql"
+2025-11-29 13:52:24,821 - INFO - API: Found 0 results. Quota: 59/100
+2025-11-29 13:52:24,822 - INFO - No results returned from search engine for dork: intitle:"index of" "database.sql"
+2025-11-29 13:52:24,822 - INFO - Scan completed.
+2025-11-29 13:52:24,823 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:24,823 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "backup.sql"
+2025-11-29 13:52:25,533 - INFO - API: Found 0 results. Quota: 60/100
+2025-11-29 13:52:25,534 - INFO - No results returned from search engine for dork: intitle:"index of" "backup.sql"
+2025-11-29 13:52:25,535 - INFO - Scan completed.
+2025-11-29 13:52:25,536 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:25,536 - INFO - Searching Google (API) for: site:example.com filetype:sql intext:wp_users phpmyadmin
+2025-11-29 13:52:26,112 - INFO - API: Found 0 results. Quota: 61/100
+2025-11-29 13:52:26,114 - INFO - No results returned from search engine for dork: filetype:sql intext:wp_users phpmyadmin
+2025-11-29 13:52:26,114 - INFO - Scan completed.
+2025-11-29 13:52:26,116 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:26,116 - INFO - Searching Google (API) for: site:example.com intext:"# phpMyAdmin MySQL-Dump" filetype:txt
+2025-11-29 13:52:26,750 - INFO - API: Found 0 results. Quota: 62/100
+2025-11-29 13:52:26,751 - INFO - No results returned from search engine for dork: intext:"# phpMyAdmin MySQL-Dump" filetype:txt
+2025-11-29 13:52:26,751 - INFO - Scan completed.
+2025-11-29 13:52:26,752 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:26,752 - INFO - Searching Google (API) for: site:example.com intitle:"index of"
+2025-11-29 13:52:27,520 - INFO - API: Found 0 results. Quota: 63/100
+2025-11-29 13:52:27,521 - INFO - No results returned from search engine for dork: intitle:"index of"
+2025-11-29 13:52:27,522 - INFO - Scan completed.
+2025-11-29 13:52:27,523 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:27,524 - INFO - Searching Google (API) for: site:example.com "Parent Directory"
+2025-11-29 13:52:28,123 - INFO - API: Found 0 results. Quota: 64/100
+2025-11-29 13:52:28,125 - INFO - No results returned from search engine for dork: "Parent Directory"
+2025-11-29 13:52:28,125 - INFO - Scan completed.
+2025-11-29 13:52:28,125 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:28,125 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "parent directory"
+2025-11-29 13:52:28,763 - INFO - API: Found 0 results. Quota: 65/100
+2025-11-29 13:52:28,764 - INFO - No results returned from search engine for dork: intitle:"index of" "parent directory"
+2025-11-29 13:52:28,765 - INFO - Scan completed.
+2025-11-29 13:52:28,766 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:28,766 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "DCIM"
+2025-11-29 13:52:29,631 - INFO - API: Found 0 results. Quota: 66/100
+2025-11-29 13:52:29,633 - INFO - No results returned from search engine for dork: intitle:"index of" "DCIM"
+2025-11-29 13:52:29,633 - INFO - Scan completed.
+2025-11-29 13:52:29,634 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:29,635 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "ftp" (pub | incoming)
+2025-11-29 13:52:30,317 - INFO - API: Found 0 results. Quota: 67/100
+2025-11-29 13:52:30,318 - INFO - No results returned from search engine for dork: intitle:"index of" "ftp" (pub | incoming)
+2025-11-29 13:52:30,318 - INFO - Scan completed.
+2025-11-29 13:52:30,320 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:30,321 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "backup"
+2025-11-29 13:52:30,957 - INFO - API: Found 0 results. Quota: 68/100
+2025-11-29 13:52:30,959 - INFO - No results returned from search engine for dork: intitle:"index of" "backup"
+2025-11-29 13:52:30,959 - INFO - Scan completed.
+2025-11-29 13:52:30,961 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:30,961 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "mail"
+2025-11-29 13:52:31,676 - INFO - API: Found 0 results. Quota: 69/100
+2025-11-29 13:52:31,677 - INFO - No results returned from search engine for dork: intitle:"index of" "mail"
+2025-11-29 13:52:31,677 - INFO - Scan completed.
+2025-11-29 13:52:31,678 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:31,679 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "password"
+2025-11-29 13:52:32,331 - INFO - API: Found 0 results. Quota: 70/100
+2025-11-29 13:52:32,333 - INFO - No results returned from search engine for dork: intitle:"index of" "password"
+2025-11-29 13:52:32,333 - INFO - Scan completed.
+2025-11-29 13:52:32,334 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:32,334 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "secrets"
+2025-11-29 13:52:33,235 - INFO - API: Found 0 results. Quota: 71/100
+2025-11-29 13:52:33,236 - INFO - No results returned from search engine for dork: intitle:"index of" "secrets"
+2025-11-29 13:52:33,236 - INFO - Scan completed.
+2025-11-29 13:52:33,239 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:33,239 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "config"
+2025-11-29 13:52:33,825 - INFO - API: Found 0 results. Quota: 72/100
+2025-11-29 13:52:33,828 - INFO - No results returned from search engine for dork: intitle:"index of" "config"
+2025-11-29 13:52:33,828 - INFO - Scan completed.
+2025-11-29 13:52:33,829 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:33,829 - INFO - Searching Google (API) for: site:example.com inurl:phpinfo.php
+2025-11-29 13:52:34,727 - INFO - API: Found 0 results. Quota: 73/100
+2025-11-29 13:52:34,728 - INFO - No results returned from search engine for dork: inurl:phpinfo.php
+2025-11-29 13:52:34,728 - INFO - Scan completed.
+2025-11-29 13:52:34,730 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:34,730 - INFO - Searching Google (API) for: site:example.com inurl:.git/config
+2025-11-29 13:52:35,309 - INFO - API: Found 0 results. Quota: 74/100
+2025-11-29 13:52:35,311 - INFO - No results returned from search engine for dork: inurl:.git/config
+2025-11-29 13:52:35,311 - INFO - Scan completed.
+2025-11-29 13:52:35,312 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:35,312 - INFO - Searching Google (API) for: site:example.com inurl:server-status "apache"
+2025-11-29 13:52:35,897 - INFO - API: Found 0 results. Quota: 75/100
+2025-11-29 13:52:35,900 - INFO - No results returned from search engine for dork: inurl:server-status "apache"
+2025-11-29 13:52:35,900 - INFO - Scan completed.
+2025-11-29 13:52:35,902 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:35,902 - INFO - Searching Google (API) for: site:example.com inurl:server-info "Apache Server Information"
+2025-11-29 13:52:36,694 - INFO - API: Found 0 results. Quota: 76/100
+2025-11-29 13:52:36,696 - INFO - No results returned from search engine for dork: inurl:server-info "Apache Server Information"
+2025-11-29 13:52:36,696 - INFO - Scan completed.
+2025-11-29 13:52:36,698 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:36,698 - INFO - Searching Google (API) for: site:example.com inurl:"/server-status" intext:"Apache Server Status"
+2025-11-29 13:52:37,317 - INFO - API: Found 0 results. Quota: 77/100
+2025-11-29 13:52:37,319 - INFO - No results returned from search engine for dork: inurl:"/server-status" intext:"Apache Server Status"
+2025-11-29 13:52:37,319 - INFO - Scan completed.
+2025-11-29 13:52:37,321 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:37,321 - INFO - Searching Google (API) for: site:example.com intitle:"Welcome to JBoss"
+2025-11-29 13:52:37,864 - INFO - API: Found 0 results. Quota: 78/100
+2025-11-29 13:52:37,865 - INFO - No results returned from search engine for dork: intitle:"Welcome to JBoss"
+2025-11-29 13:52:37,866 - INFO - Scan completed.
+2025-11-29 13:52:37,867 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:37,867 - INFO - Searching Google (API) for: site:example.com intitle:"Test Page for Apache Installation"
+2025-11-29 13:52:38,414 - INFO - API: Found 0 results. Quota: 79/100
+2025-11-29 13:52:38,416 - INFO - No results returned from search engine for dork: intitle:"Test Page for Apache Installation"
+2025-11-29 13:52:38,416 - INFO - Scan completed.
+2025-11-29 13:52:38,418 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:38,418 - INFO - Searching Google (API) for: site:example.com inurl:"/examples/jsp/snp/snoop.jsp"
+2025-11-29 13:52:39,136 - INFO - API: Found 0 results. Quota: 80/100
+2025-11-29 13:52:39,137 - INFO - No results returned from search engine for dork: inurl:"/examples/jsp/snp/snoop.jsp"
+2025-11-29 13:52:39,137 - INFO - Scan completed.
+2025-11-29 13:52:39,139 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:39,140 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "docker-compose.yml"
+2025-11-29 13:52:39,680 - INFO - API: Found 0 results. Quota: 81/100
+2025-11-29 13:52:39,682 - INFO - No results returned from search engine for dork: intitle:"index of" "docker-compose.yml"
+2025-11-29 13:52:39,683 - INFO - Scan completed.
+2025-11-29 13:52:39,684 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:39,684 - INFO - Searching Google (API) for: site:example.com filetype:pem
+2025-11-29 13:52:40,193 - INFO - API: Found 0 results. Quota: 82/100
+2025-11-29 13:52:40,194 - INFO - No results returned from search engine for dork: filetype:pem
+2025-11-29 13:52:40,195 - INFO - Scan completed.
+2025-11-29 13:52:40,195 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:40,195 - INFO - Searching Google (API) for: site:example.com filetype:key
+2025-11-29 13:52:40,695 - INFO - API: Found 0 results. Quota: 83/100
+2025-11-29 13:52:40,696 - INFO - No results returned from search engine for dork: filetype:key
+2025-11-29 13:52:40,696 - INFO - Scan completed.
+2025-11-29 13:52:40,697 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:40,698 - INFO - Searching Google (API) for: site:example.com filetype:config
+2025-11-29 13:52:41,223 - INFO - API: Found 0 results. Quota: 84/100
+2025-11-29 13:52:41,226 - INFO - No results returned from search engine for dork: filetype:config
+2025-11-29 13:52:41,226 - INFO - Scan completed.
+2025-11-29 13:52:41,229 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:41,229 - INFO - Searching Google (API) for: site:example.com filetype:yml intext:password
+2025-11-29 13:52:41,977 - INFO - API: Found 0 results. Quota: 85/100
+2025-11-29 13:52:41,978 - INFO - No results returned from search engine for dork: filetype:yml intext:password
+2025-11-29 13:52:41,979 - INFO - Scan completed.
+2025-11-29 13:52:41,979 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:41,979 - INFO - Searching Google (API) for: site:example.com filetype:ovpn
+2025-11-29 13:52:42,523 - INFO - API: Found 0 results. Quota: 86/100
+2025-11-29 13:52:42,525 - INFO - No results returned from search engine for dork: filetype:ovpn
+2025-11-29 13:52:42,526 - INFO - Scan completed.
+2025-11-29 13:52:42,527 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:42,527 - INFO - Searching Google (API) for: site:example.com filetype:kdbx
+2025-11-29 13:52:43,324 - INFO - API: Found 0 results. Quota: 87/100
+2025-11-29 13:52:43,326 - INFO - No results returned from search engine for dork: filetype:kdbx
+2025-11-29 13:52:43,326 - INFO - Scan completed.
+2025-11-29 13:52:43,327 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:43,327 - INFO - Searching Google (API) for: site:example.com filetype:rdp
+2025-11-29 13:52:43,887 - INFO - API: Found 0 results. Quota: 88/100
+2025-11-29 13:52:43,889 - INFO - No results returned from search engine for dork: filetype:rdp
+2025-11-29 13:52:43,889 - INFO - Scan completed.
+2025-11-29 13:52:43,890 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:43,891 - INFO - Searching Google (API) for: site:example.com inurl:"id_rsa" -inurl:"pub"
+2025-11-29 13:52:44,439 - INFO - API: Found 0 results. Quota: 89/100
+2025-11-29 13:52:44,440 - INFO - No results returned from search engine for dork: inurl:"id_rsa" -inurl:"pub"
+2025-11-29 13:52:44,440 - INFO - Scan completed.
+2025-11-29 13:52:44,442 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:44,442 - INFO - Searching Google (API) for: site:example.com inurl:"known_hosts"
+2025-11-29 13:52:45,051 - INFO - API: Found 0 results. Quota: 90/100
+2025-11-29 13:52:45,053 - INFO - No results returned from search engine for dork: inurl:"known_hosts"
+2025-11-29 13:52:45,053 - INFO - Scan completed.
+2025-11-29 13:52:45,054 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:45,054 - INFO - Searching Google (API) for: site:example.com filetype:json intext:"client_secret"
+2025-11-29 13:52:45,637 - INFO - API: Found 0 results. Quota: 91/100
+2025-11-29 13:52:45,639 - INFO - No results returned from search engine for dork: filetype:json intext:"client_secret"
+2025-11-29 13:52:45,640 - INFO - Scan completed.
+2025-11-29 13:52:45,642 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:45,642 - INFO - Searching Google (API) for: site:example.com filetype:xml intext:"password"
+2025-11-29 13:52:46,237 - INFO - API: Found 0 results. Quota: 92/100
+2025-11-29 13:52:46,238 - INFO - No results returned from search engine for dork: filetype:xml intext:"password"
+2025-11-29 13:52:46,238 - INFO - Scan completed.
+2025-11-29 13:52:46,239 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:46,239 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "wp-config.php"
+2025-11-29 13:52:47,012 - INFO - API: Found 0 results. Quota: 93/100
+2025-11-29 13:52:47,014 - INFO - No results returned from search engine for dork: intitle:"index of" "wp-config.php"
+2025-11-29 13:52:47,014 - INFO - Scan completed.
+2025-11-29 13:52:47,015 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:47,016 - INFO - Searching Google (API) for: site:example.com inurl:"wp-config.php" intext:"DB_PASSWORD"
+2025-11-29 13:52:47,578 - INFO - API: Found 0 results. Quota: 94/100
+2025-11-29 13:52:47,579 - INFO - No results returned from search engine for dork: inurl:"wp-config.php" intext:"DB_PASSWORD"
+2025-11-29 13:52:47,580 - INFO - Scan completed.
+2025-11-29 13:52:47,580 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:47,581 - INFO - Searching Google (API) for: site:s3.amazonaws.com
+2025-11-29 13:52:48,223 - INFO - API: Found 10 results. Quota: 95/100
+2025-11-29 13:52:48,225 - INFO - Found 10 results for dork: site:s3.amazonaws.com
+2025-11-29 13:52:48,226 - INFO - Found: Cloud Object Storage – Amazon S3 – Amazon Web Services - https://s3.amazonaws.com/
+2025-11-29 13:52:48,227 - INFO - Found: FNAF Unblocked - FreezeNova - https://unblocked-games.s3.amazonaws.com/fnaf.html
+2025-11-29 13:52:48,227 - INFO - Found: Sustainable Management of Industrial Non-Hazardous Secondary ... - https://edgi-wm-archive.s3.amazonaws.com/66d43eb980db4a8af54addeed454d01c2fe10da0b2ba83c233792a5a2c5163e3
+2025-11-29 13:52:48,228 - INFO - Found: Frequent Heat Island Questions and Resources | US EPA - https://edgi-wm-archive.s3.amazonaws.com/294f770f19750fdc3990b504b7bdf432a0f1baa4a9e595bf39b9e325d7d6dcea
+2025-11-29 13:52:48,229 - INFO - Found: Protecting Children's Environmental Health | US EPA - https://edgi-wm-archive.s3.amazonaws.com/bdd8415c47cf78e2d6bb05ed9425726eb51339a67a7c00759b25b04f8476d37e
+2025-11-29 13:52:48,229 - INFO - Found: About OEEO | OEEO | CDC - https://edgi-wm-archive.s3.amazonaws.com/507adb1b0a54891109840b15ce186f89e83d0d5bf3f9d74408e782de5426efb9
+2025-11-29 13:52:48,230 - INFO - Found: Climate Change Impacts | US EPA - https://edgi-wm-archive.s3.amazonaws.com/d7fbae87d63cc25b5b793e6acc569c2627d1c6a537945e98c9df5b40eeb61939
+2025-11-29 13:52:48,231 - INFO - Found: Specific EPA Grant Programs | US EPA - https://edgi-wm-archive.s3.amazonaws.com/9fafe1a104be5fada012b23a7859e3377a8e6130ff5516be7e6983bea8cbe669
+2025-11-29 13:52:48,232 - INFO - Found: Non-CO2 Greenhouse Gas Emission Projections & Mitigation | US ... - https://edgi-wm-archive.s3.amazonaws.com/151c3ce61af2dfb47bc9d1ec36fcdc5963b1d7a45a81dfc46c1325ccc1124be2
+2025-11-29 13:52:48,233 - INFO - Found: Financial Assistance from the Methane Emissions Reduction ... - https://edgi-wm-archive.s3.amazonaws.com/4132bd0fc568e93171b1129d88c4b37420f1c1e926565ac5aabf3629440b11ae
+2025-11-29 13:52:48,233 - INFO - Scan completed.
+2025-11-29 13:52:48,234 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:48,234 - INFO - Searching Google (API) for: site:blob.core.windows.net
+2025-11-29 13:52:49,101 - INFO - API: Found 10 results. Quota: 96/100
+2025-11-29 13:52:49,102 - INFO - Found 10 results for dork: site:blob.core.windows.net
+2025-11-29 13:52:49,103 - INFO - Found: Type VI secretion system mutations reduced competitive fitness of ... - https://rcastoragev2.blob.core.windows.net/1954ac68335a6a63d2c7e94199bfc30b/PMC8578542.pdf
+2025-11-29 13:52:49,104 - INFO - Found: TAF1 plays a critical role in AML1-ETO driven leukemogenesis ... - https://rcastoragev2.blob.core.windows.net/84697b95cced339adf373fae2a548875/PMC6820555.pdf
+2025-11-29 13:52:49,104 - INFO - Found: Bone-targeting AAV-mediated silencing of Schnurri-3 prevents bone ... - https://rcastoragev2.blob.core.windows.net/79ccdd535abe623bce73caed7e03e976/PMC6609711.pdf
+2025-11-29 13:52:49,105 - INFO - Found: SARS-CoV-2-mediated dysregulation of metabolism and autophagy ... - https://rcastoragev2.blob.core.windows.net/acb8d259d493b924ddc417ef4dee98d3/PMC8217552.pdf
+2025-11-29 13:52:49,106 - INFO - Found: Combination therapy protects macaques against advanced Marburg ... - https://rcastoragev2.blob.core.windows.net/3216c4fe290483cd5608e5f381dd6298/PMC7994808.pdf
+2025-11-29 13:52:49,106 - INFO - Found: Endogenous aldehyde accumulation generates genotoxicity and ... - https://rcastoragev2.blob.core.windows.net/fde4d8176f94933989732c77b01de3be/PMC7935981.pdf
+2025-11-29 13:52:49,107 - INFO - Found: A histone H3K4me1-specific binding protein is required for siRNA ... - https://rcastoragev2.blob.core.windows.net/a40e61c8a2385b1994026352f00555f6/PMC8184781.pdf
+2025-11-29 13:52:49,107 - INFO - Found: Superstrong, superstiff, and conductive alginate hydrogels | Nature ... - https://rcastoragev2.blob.core.windows.net/ae7a5da4e6423da001704984f79709d5/PMC9156673.pdf
+2025-11-29 13:52:49,107 - INFO - Found: Interface-induced magnetic polar metal phase in complex oxides ... - https://rcastoragev2.blob.core.windows.net/ef539405593479fd4260357514c4317f/PMC6868157.pdf
+2025-11-29 13:52:49,109 - INFO - Found: Mouse tissue glycome atlas 2022 highlights inter-organ variation in ... - https://rcastoragev2.blob.core.windows.net/771a56148ddcd5651af0e50427611964/PMC9592591.pdf
+2025-11-29 13:52:49,109 - INFO - Scan completed.
+2025-11-29 13:52:49,110 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:49,110 - INFO - Searching Google (API) for: site:googleapis.com
+2025-11-29 13:52:49,801 - INFO - API: Found 10 results. Quota: 97/100
+2025-11-29 13:52:49,802 - INFO - Found 10 results for dork: site:googleapis.com
+2025-11-29 13:52:49,804 - INFO - Found: SocialMediaPosting - Schema.org Type - https://schema.googleapis.com/SocialMediaPosting
+2025-11-29 13:52:49,806 - INFO - Found: WebApplication - Schema.org Type - https://schema.googleapis.com/WebApplication
+2025-11-29 13:52:49,807 - INFO - Found: image - Schema.org Property - https://schema.googleapis.com/image
+2025-11-29 13:52:49,808 - INFO - Found: LocalBusiness - Schema.org Type - https://schema.googleapis.com/LocalBusiness
+2025-11-29 13:52:49,810 - INFO - Found: Offer - Schema.org Type - https://schema.googleapis.com/Offer
+2025-11-29 13:52:49,811 - INFO - Found: identifier - Schema.org Property - https://schema.googleapis.com/identifier
+2025-11-29 13:52:49,811 - INFO - Found: location - Schema.org Property - https://schema.googleapis.com/location
+2025-11-29 13:52:49,812 - INFO - Found: datePublished - Schema.org Property - https://schema.googleapis.com/datePublished
+2025-11-29 13:52:49,813 - INFO - Found: Photograph - Schema.org Type - https://schema.googleapis.com/Photograph
+2025-11-29 13:52:49,814 - INFO - Found: NewsArticle - Schema.org Type - https://schema.googleapis.com/NewsArticle
+2025-11-29 13:52:49,814 - INFO - Scan completed.
+2025-11-29 13:52:49,816 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:49,816 - INFO - Searching Google (API) for: site:drive.google.com
+2025-11-29 13:52:50,474 - INFO - API: Found 10 results. Quota: 98/100
+2025-11-29 13:52:50,477 - INFO - Found 10 results for dork: site:drive.google.com
+2025-11-29 13:52:50,478 - INFO - Found: Sign-in - Google Drive - https://drive.google.com/drive/recent
+2025-11-29 13:52:50,479 - INFO - Found: Sign-in - Google Drive - https://drive.google.com/drive/settings
+2025-11-29 13:52:50,480 - INFO - Found: Sign-in - Google Drive - https://drive.google.com/drive/home
+2025-11-29 13:52:50,480 - INFO - Found: Sign-in - Google Drive - https://drive.google.com/drive/starred
+2025-11-29 13:52:50,481 - INFO - Found: Sign-in - Google Drive - https://drive.google.com/drive/quota
+2025-11-29 13:52:50,481 - INFO - Found: Sign in - Google Accounts - https://drive.google.com/keep/
+2025-11-29 13:52:50,482 - INFO - Found: Sign-in - Google Drive - https://drive.google.com/drive/u/0
+2025-11-29 13:52:50,482 - INFO - Found: PMBOK 6 EN.pdf - Google Drive - https://drive.google.com/file/d/1Ln91Ies6LZ78W2aRQhW68dJ9vRX1oPba
+2025-11-29 13:52:50,483 - INFO - Found: Bio In Instagram - Google Drive - https://drive.google.com/file/d/1eoYBwDDHLAQ7RcCignAn69EzDzRlcqVo/
+2025-11-29 13:52:50,483 - INFO - Found: Jane The Virgin - Season 1 - Google Drive - https://drive.google.com/file/d/1AHdswaCFq1TVdY1XyHIeawQc_pQfpMIW/
+2025-11-29 13:52:50,483 - INFO - Scan completed.
+2025-11-29 13:52:50,484 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:50,484 - INFO - Searching Google (API) for: site:example.com intitle:"index of" "aws_access_key_id"
+2025-11-29 13:52:51,040 - INFO - API: Found 0 results. Quota: 99/100
+2025-11-29 13:52:51,042 - INFO - No results returned from search engine for dork: intitle:"index of" "aws_access_key_id"
+2025-11-29 13:52:51,042 - INFO - Scan completed.
+2025-11-29 13:52:51,044 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,044 - INFO - Searching Google (API) for: site:example.com intext:"AKIA" intext:"AWS_SECRET_ACCESS_KEY"
+2025-11-29 13:52:51,568 - INFO - API: Found 0 results. Quota: 100/100
+2025-11-29 13:52:51,569 - INFO - No results returned from search engine for dork: intext:"AKIA" intext:"AWS_SECRET_ACCESS_KEY"
+2025-11-29 13:52:51,570 - INFO - Scan completed.
+2025-11-29 13:52:51,571 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,571 - INFO - Searching Google (API) for: site:trello.com
+2025-11-29 13:52:51,571 - WARNING - Daily API quota (100) exceeded. Switch to proxy mode.
+2025-11-29 13:52:51,571 - WARNING - API failed or quota exceeded.
+2025-11-29 13:52:51,572 - INFO - No results returned from search engine for dork: site:trello.com
+2025-11-29 13:52:51,572 - INFO - Scan completed.
+2025-11-29 13:52:51,573 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,573 - INFO - Searching Google (API) for: site:jira.com
+2025-11-29 13:52:51,573 - WARNING - Daily API quota (100) exceeded. Switch to proxy mode.
+2025-11-29 13:52:51,573 - WARNING - API failed or quota exceeded.
+2025-11-29 13:52:51,573 - INFO - No results returned from search engine for dork: site:jira.com
+2025-11-29 13:52:51,574 - INFO - Scan completed.
+2025-11-29 13:52:51,575 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,575 - INFO - Searching Google (API) for: site:atlassian.net
+2025-11-29 13:52:51,575 - WARNING - Daily API quota (100) exceeded. Switch to proxy mode.
+2025-11-29 13:52:51,575 - WARNING - API failed or quota exceeded.
+2025-11-29 13:52:51,575 - INFO - No results returned from search engine for dork: site:atlassian.net
+2025-11-29 13:52:51,575 - INFO - Scan completed.
+2025-11-29 13:52:51,575 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,575 - INFO - Searching Google (API) for: site:example.com inurl:"/jira/secure/Dashboard.jspa"
+2025-11-29 13:52:51,577 - WARNING - Daily API quota (100) exceeded. Switch to proxy mode.
+2025-11-29 13:52:51,577 - WARNING - API failed or quota exceeded.
+2025-11-29 13:52:51,577 - INFO - No results returned from search engine for dork: inurl:"/jira/secure/Dashboard.jspa"
+2025-11-29 13:52:51,577 - INFO - Scan completed.
+2025-11-29 13:52:51,578 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,578 - INFO - Searching Google (API) for: site:example.com inurl:"/trello/b/"
+2025-11-29 13:52:51,578 - WARNING - Daily API quota (100) exceeded. Switch to proxy mode.
+2025-11-29 13:52:51,578 - WARNING - API failed or quota exceeded.
+2025-11-29 13:52:51,578 - INFO - No results returned from search engine for dork: inurl:"/trello/b/"
+2025-11-29 13:52:51,578 - INFO - Scan completed.
+2025-11-29 13:52:51,578 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,578 - INFO - Searching Google (API) for: site:example.com inurl:"/git/" intitle:"index of"
+2025-11-29 13:52:51,579 - WARNING - Daily API quota (100) exceeded. Switch to proxy mode.
+2025-11-29 13:52:51,579 - WARNING - API failed or quota exceeded.
+2025-11-29 13:52:51,579 - INFO - No results returned from search engine for dork: inurl:"/git/" intitle:"index of"
+2025-11-29 13:52:51,579 - INFO - Scan completed.
+2025-11-29 13:52:51,580 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,580 - INFO - Searching Google (API) for: site:example.com inurl:"/gitlab/" intitle:"index of"
+2025-11-29 13:52:51,580 - WARNING - Daily API quota (100) exceeded. Switch to proxy mode.
+2025-11-29 13:52:51,581 - WARNING - API failed or quota exceeded.
+2025-11-29 13:52:51,581 - INFO - No results returned from search engine for dork: inurl:"/gitlab/" intitle:"index of"
+2025-11-29 13:52:51,581 - INFO - Scan completed.
+2025-11-29 13:52:51,582 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,582 - INFO - Searching Google (API) for: site:example.com inurl:"/jenkins/" intitle:"Dashboard"
+2025-11-29 13:52:51,582 - WARNING - Daily API quota (100) exceeded. Switch to proxy mode.
+2025-11-29 13:52:51,582 - WARNING - API failed or quota exceeded.
+2025-11-29 13:52:51,582 - INFO - No results returned from search engine for dork: inurl:"/jenkins/" intitle:"Dashboard"
+2025-11-29 13:52:51,583 - INFO - Scan completed.
+2025-11-29 13:52:51,583 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:52:51,584 - INFO - Searching Google (API) for: site:example.com intitle:"Dashboard [Jenkins]"
+2025-11-29 13:52:51,584 - WARNING - Daily API quota (100) exceeded. Switch to proxy mode.
+2025-11-29 13:52:51,584 - WARNING - API failed or quota exceeded.
+2025-11-29 13:52:51,584 - INFO - No results returned from search engine for dork: intitle:"Dashboard [Jenkins]"
+2025-11-29 13:52:51,584 - INFO - Scan completed.
+2025-11-29 13:52:51,584 - INFO - Scan finished.
+2025-11-29 13:52:51,584 - INFO - Results saved to output/example.com/
+2025-11-29 13:54:12,696 - INFO - Starting CLI Mode...
+2025-11-29 13:54:12,696 - INFO - Using search engine: google_api
+2025-11-29 13:54:12,697 - INFO - Loaded API credentials from config.json
+2025-11-29 13:54:12,697 - INFO - Category filter applied: ['admin', 'exposed_env'] -> 9/109 dorks
+2025-11-29 13:54:12,698 - WARNING - Unknown categories ignored: ['admin']
+2025-11-29 13:54:12,698 - INFO - Limit applied: 5/9 dorks
+2025-11-29 13:54:12,699 - INFO - Target: example.com
+2025-11-29 13:54:12,699 - INFO - Loaded 5 dorks to scan.
+2025-11-29 13:54:12,699 - INFO - Starting scan (Press Ctrl+C to stop)...
+2025-11-29 13:54:12,701 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:54:12,701 - INFO - Searching Google (API) for: site:example.com filetype:env
+2025-11-29 13:54:13,319 - INFO - API: Found 0 results. Quota: 1/100
+2025-11-29 13:54:13,321 - INFO - No results returned from search engine for dork: filetype:env
+2025-11-29 13:54:13,321 - INFO - Scan completed.
+2025-11-29 13:54:13,325 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:54:13,325 - INFO - Searching Google (API) for: site:example.com intext:"DB_PASSWORD" ext:env
+2025-11-29 13:54:14,218 - INFO - API: Found 0 results. Quota: 2/100
+2025-11-29 13:54:14,221 - INFO - No results returned from search engine for dork: intext:"DB_PASSWORD" ext:env
+2025-11-29 13:54:14,221 - INFO - Scan completed.
+2025-11-29 13:54:14,224 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:54:14,224 - INFO - Searching Google (API) for: site:example.com inurl:/.env
+2025-11-29 13:54:15,030 - INFO - API: Found 1 results. Quota: 3/100
+2025-11-29 13:54:15,032 - INFO - Found 1 results for dork: inurl:/.env
+2025-11-29 13:54:15,033 - INFO - Found: Example Domain - https://example.com/
+2025-11-29 13:54:15,033 - INFO - Scan completed.
+2025-11-29 13:54:15,034 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:54:15,034 - INFO - Searching Google (API) for: site:example.com index of /.env
+2025-11-29 13:54:15,723 - INFO - API: Found 0 results. Quota: 4/100
+2025-11-29 13:54:15,725 - INFO - No results returned from search engine for dork: index of /.env
+2025-11-29 13:54:15,725 - INFO - Scan completed.
+2025-11-29 13:54:15,725 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:54:15,725 - INFO - Searching Google (API) for: site:example.com filetype:env intext:"APP_ENV"
+2025-11-29 13:54:16,580 - INFO - API: Found 0 results. Quota: 5/100
+2025-11-29 13:54:16,582 - INFO - No results returned from search engine for dork: filetype:env intext:"APP_ENV"
+2025-11-29 13:54:16,582 - INFO - Scan completed.
+2025-11-29 13:54:16,582 - INFO - Scan finished.
+2025-11-29 13:54:16,582 - INFO - Results saved to output/example.com/
+2025-11-29 13:55:08,050 - INFO - Starting CLI Mode...
+2025-11-29 13:55:08,050 - INFO - Using search engine: google_api
+2025-11-29 13:55:08,051 - INFO - Loaded API credentials from config.json
+2025-11-29 13:55:08,051 - INFO - Category filter applied: ['exposed_env'] -> 9/109 dorks
+2025-11-29 13:55:08,051 - INFO - Limit applied: 5/9 dorks
+2025-11-29 13:55:08,051 - INFO - Target: example.com
+2025-11-29 13:55:08,052 - INFO - Loaded 5 dorks to scan.
+2025-11-29 13:55:08,052 - INFO - Starting scan (Press Ctrl+C to stop)...
+2025-11-29 13:55:08,053 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:55:08,053 - INFO - Searching Google (API) for: site:example.com filetype:env
+2025-11-29 13:55:08,813 - INFO - API: Found 0 results. Quota: 1/100
+2025-11-29 13:55:08,814 - INFO - No results returned from search engine for dork: filetype:env
+2025-11-29 13:55:08,815 - INFO - Scan completed.
+2025-11-29 13:55:08,816 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:55:08,816 - INFO - Searching Google (API) for: site:example.com intext:"DB_PASSWORD" ext:env
+2025-11-29 13:55:09,437 - INFO - API: Found 0 results. Quota: 2/100
+2025-11-29 13:55:09,438 - INFO - No results returned from search engine for dork: intext:"DB_PASSWORD" ext:env
+2025-11-29 13:55:09,439 - INFO - Scan completed.
+2025-11-29 13:55:09,440 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:55:09,440 - INFO - Searching Google (API) for: site:example.com inurl:/.env
+2025-11-29 13:55:10,386 - INFO - API: Found 0 results. Quota: 3/100
+2025-11-29 13:55:10,388 - INFO - No results returned from search engine for dork: inurl:/.env
+2025-11-29 13:55:10,388 - INFO - Scan completed.
+2025-11-29 13:55:10,390 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:55:10,390 - INFO - Searching Google (API) for: site:example.com index of /.env
+2025-11-29 13:55:11,276 - INFO - API: Found 0 results. Quota: 4/100
+2025-11-29 13:55:11,277 - INFO - No results returned from search engine for dork: index of /.env
+2025-11-29 13:55:11,277 - INFO - Scan completed.
+2025-11-29 13:55:11,278 - INFO - Starting scan for target: example.com using GoogleAPISearchEngine
+2025-11-29 13:55:11,278 - INFO - Searching Google (API) for: site:example.com filetype:env intext:"APP_ENV"
+2025-11-29 13:55:12,047 - INFO - API: Found 0 results. Quota: 5/100
+2025-11-29 13:55:12,048 - INFO - No results returned from search engine for dork: filetype:env intext:"APP_ENV"
+2025-11-29 13:55:12,048 - INFO - Scan completed.
+2025-11-29 13:55:12,048 - INFO - Scan finished.
+2025-11-29 13:55:12,048 - INFO - Results saved to output/example.com/
+2025-11-29 13:56:19,052 - INFO - Starting CLI Mode...
+2025-11-29 13:56:19,053 - INFO - Using search engine: duckduckgo
+2025-11-29 13:56:19,054 - INFO - Category filter applied: ['exposed_env'] -> 9/109 dorks
+2025-11-29 13:56:19,054 - INFO - Limit applied: 3/9 dorks
+2025-11-29 13:56:19,054 - INFO - Target: example.com
+2025-11-29 13:56:19,054 - INFO - Loaded 3 dorks to scan.
+2025-11-29 13:56:19,055 - INFO - Starting scan (Press Ctrl+C to stop)...
+2025-11-29 13:56:19,055 - INFO - Starting scan for target: example.com using DuckDuckGoSearchEngine
+2025-11-29 13:56:19,055 - INFO - Searching DuckDuckGo for: site:example.com filetype:env
+2025-11-29 13:56:22,839 - INFO - Found 2 results for dork: filetype:env
+2025-11-29 13:56:22,840 - INFO - Found: Example Domain - https://example.com/?https://tri-environmental.com/wp-content/uploads/env-CQA3.pdf
+2025-11-29 13:56:22,841 - INFO - Found: Example Domain - 
+2025-11-29 13:56:22,841 - INFO - Scan completed.
+2025-11-29 13:56:22,842 - INFO - Starting scan for target: example.com using DuckDuckGoSearchEngine
+2025-11-29 13:56:22,843 - INFO - Searching DuckDuckGo for: site:example.com intext:"DB_PASSWORD" ext:env
+2025-11-29 13:56:25,903 - ERROR - DuckDuckGo search failed: No results found.
+2025-11-29 13:56:25,903 - INFO - No results returned from search engine for dork: intext:"DB_PASSWORD" ext:env
+2025-11-29 13:56:25,903 - INFO - Scan completed.
+2025-11-29 13:56:25,904 - INFO - Starting scan for target: example.com using DuckDuckGoSearchEngine
+2025-11-29 13:56:25,904 - INFO - Searching DuckDuckGo for: site:example.com inurl:/.env
+2025-11-29 13:56:29,480 - INFO - Found 1 results for dork: inurl:/.env
+2025-11-29 13:56:29,482 - INFO - Found: Example Domain - https://example.com/?https://tri-environmental.com/wp-content/uploads/env-CQA3.pdf
+2025-11-29 13:56:29,482 - INFO - Scan completed.
+2025-11-29 13:56:29,482 - INFO - Scan finished.
+2025-11-29 13:56:29,482 - INFO - Results saved to output/example.com/
+2025-11-29 13:56:29,486 - INFO - Also exported JSON and CSV to output/example.com/result/
+2025-11-29 14:19:46,788 - INFO - Starting CLI Mode...
+2025-11-29 14:19:46,788 - INFO - Using search engine: google_scraper
+2025-11-29 14:19:46,789 - INFO - Category filter applied: ['exposed_env'] -> 9/109 dorks
+2025-11-29 14:19:46,789 - INFO - Limit applied: 5/9 dorks
+2025-11-29 14:19:46,789 - INFO - Target: example.com
+2025-11-29 14:19:46,789 - INFO - Loaded 5 dorks to scan.
+2025-11-29 14:19:46,789 - INFO - Starting scan (Press Ctrl+C to stop)...
+2025-11-29 14:19:46,790 - INFO - Starting scan for target: example.com using GoogleScraperAsyncEngine
+2025-11-29 14:19:50,091 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:19:52,103 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:19:55,695 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:01,098 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:09,539 - INFO - No results returned from search engine for dork: filetype:env
+2025-11-29 14:20:09,540 - INFO - Scan completed.
+2025-11-29 14:20:09,540 - INFO - Starting scan for target: example.com using GoogleScraperAsyncEngine
+2025-11-29 14:20:12,307 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:14,790 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:17,913 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:23,048 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:31,463 - INFO - No results returned from search engine for dork: intext:"DB_PASSWORD" ext:env
+2025-11-29 14:20:31,463 - INFO - Scan completed.
+2025-11-29 14:20:31,464 - INFO - Starting scan for target: example.com using GoogleScraperAsyncEngine
+2025-11-29 14:20:36,001 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:38,777 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:41,932 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:47,072 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:20:55,576 - INFO - No results returned from search engine for dork: inurl:/.env
+2025-11-29 14:20:55,576 - INFO - Scan completed.
+2025-11-29 14:20:55,577 - INFO - Starting scan for target: example.com using GoogleScraperAsyncEngine
+2025-11-29 14:20:58,308 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:21:00,031 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:21:03,064 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:21:08,118 - WARNING - HTTP 429 Too Many Requests – backing off
+2025-11-29 14:21:16,511 - WARNING - Scan interrupted by user.
+2025-11-29 14:21:16,511 - INFO - Scan finished.
+2025-11-29 14:21:16,511 - INFO - Results saved to output/example.com/
+2025-11-29 14:21:16,512 - INFO - Also exported JSON and CSV to output/example.com/result/

@@ -1,0 +1,21 @@
+# For making HTTP requests to Google
+requests==2.32.5
+
+# For parsing HTML content from search results
+beautifulsoup4==4.14.2
+
+# For the Graphical User Interface (GUI)
+PySide6==6.10.1
+
+# For adding color to terminal output
+colorama==0.4.6
+
+# For running tests
+pytest==9.0.1
+
+# Async HTTP client for Google scraper
+aiohttp==3.10.10
+aiodns==3.2.0
+
+# For DuckDuckGo search (modern package)
+ddgs>=9.0.0

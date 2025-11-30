@@ -1,0 +1,2 @@
+2025-11-29 13:50:34,823 - ERROR - Google API is not configured. Please run the GUI to set it up, or create a 'google_api.json' file.
+2025-11-29 13:56:25,903 - ERROR - DuckDuckGo search failed: No results found.

@@ -1,0 +1,16 @@
+Title: Example Domain
+Link: https://example.com/
+Dork: inurl:/.env
+----------------------------------------
+Title: Example Domain
+Link: https://example.com/?https://tri-environmental.com/wp-content/uploads/env-CQA3.pdf
+Dork: filetype:env
+----------------------------------------
+Title: Example Domain
+Link: 
+Dork: filetype:env
+----------------------------------------
+Title: Example Domain
+Link: https://example.com/?https://tri-environmental.com/wp-content/uploads/env-CQA3.pdf
+Dork: inurl:/.env
+----------------------------------------

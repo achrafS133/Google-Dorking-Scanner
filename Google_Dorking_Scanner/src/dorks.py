@@ -1,0 +1,1 @@
+# This file is intentionally left empty. The dorks data is now in data/dorks.py.
